@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compra de Entradas - Ayax y Prok</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Ayax y Prok - Gira 2025</h1>
+        <img src="img/ayaxx.jpg" alt="Ayax y Prok" class="grupo-img">
+    </header>
+
+    <!-- Descripción del Grupo -->
+    <section class="descripcion">
+        <p>Ayax y Prok son dos de los artistas más destacados de la escena del rap en España. Juntos, han conquistado a miles de seguidores con su estilo único y sus potentes letras . Desde su formación en 2015, han revolucionado la escena del rap español con álbumes como "Cara y Cruz" y "Rojo y negro". Su música aborda temas sociales, políticos y personales con una honestidad cruda y un flow característico.</p>
+    </section>
+
+    <!-- Tabla con Fechas de Conciertos -->
+    <section>
+        <h2>Fechas de los Conciertos</h2>
+        <table>
+            <tr>
+                <th>Fecha</th>
+                <th>Ciudad</th>
+                <th>Hora</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>05/10/2025</td>
+                <td>Jaén</td>
+                <td>20:00</td>
+                <td>20€</td>
+            </tr>
+            <tr>
+                <td>10/10/2025</td>
+                <td>Madrid</td>
+                <td>21:00</td>
+                <td>30€</td>
+            </tr>
+            <tr>
+                <td>15/10/2025</td>
+                <td>Barcelona</td>
+                <td>19:00</td>
+                <td>30€</td>
+            </tr>
+            <tr>
+                <td>20/10/2025</td>
+                <td>Granada</td>
+                <td>20:30</td>
+                <td>25€</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Formulario de Compra -->
+    <section>
+        <h1>Compra tus Entradas</h1>
+		
+<form id="formCompra" onsubmit="return guardarDatos();">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" required> 
+	<label for="fecha">Fecha y Ciudad:</label>
+    <select id="fecha" required>
+        <option value="05/10/2025 - Jaén">05/10/2025 - Jaén</option>
+        <option value="10/10/2025 - Madrid">10/10/2025 - Madrid</option>
+        <option value="15/10/2025 - Barcelona">15/10/2025 - Barcelona</option>
+        <option value="20/10/2025 - Granada">20/10/2025 - Granada</option>
+    </select>
+
+    <label for="entradas">Cantidad de Entradas:</label>
+    <input type="number" id="entradas" min="1" required>
+
+    <label for="categoria">Categoría:</label>
+    <select id="categoria" required>
+        <option value="General">General</option>
+        <option value="VIP">VIP</option>
+    </select>
+
+    <fieldset>
+        <legend>Método de Pago:</legend>
+        <!-- Opción de pago con Tarjeta de Crédito -->
+        <label>
+            <input type="radio" name="pago" value="Tarjeta" required>
+            <img src="img/master.png" alt="Tarjeta de Crédito" class="metodo-pago-img">
+            Tarjeta de Crédito
+        </label>
+
+        <!-- Opción de pago con PayPal -->
+        <label>
+            <input type="radio" name="pago" value="PayPal">
+            <img src="img/paypal.png" alt="PayPal" class="metodo-pago-img">
+            PayPal
+        </label>
+        <!-- Opción de pago con Bizum -->
+        <label>
+            <input type="radio" name="pago" value="Bizum">
+            <img src="img/bizumm.jpg" alt="Bizum" class="metodo-pago-img">
+            Bizum
+        </label>
+    </fieldset>
+        <!-- Condiciones y terminos -->
+    <label><input type="checkbox" id="terminos" required> Acepto los términos y condiciones</label>
+        <!-- Boton confirmacion -->
+    <button type="submit">Confirmar Compra</button>
+</form>
+
+    </section>
+
+	    <!-- Estilo css y codigo para funcionalidad -->
+	<link rel="stylesheet" href="css/styles.css">
+	
+	<script src="js/script.js"></script>
+
+</body>
+</html>
